@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <style>
+
+  </style>
+
+</head>
+<body>
+ <div class="bg-dark">
+          <nav class="navbar navbar-expand-lg bg-body-tertiary bg-info-subtle">
+        <div class="container-fluid  ">
+          <img src="https://th.bing.com/th/id/OIP.eQtvWRQrcDe_87tv7WU35wHaE7?w=296&h=197&c=7&r=0&o=5&dpr=1.3&pid=1.7" height="100px" width="120px">
+            <a class="navbar-brand" href="#">Manga n Novel </a>
+
+          <button class=" navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+            <!-- <a class="navbar-brand" href="#">Manga n Novel </a> -->
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item fs-4 ">
+                <a class="nav-link active text-info" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item fs-4">
+                <a class="nav-link text-info" href="#">Latest</a>
+              </li>
+              <li class="nav-item fs-4">
+                <a class="nav-link text-info" href="#">Browse</a>
+              </li>
+              <li class="nav-item fs-4">
+                <a class="nav-link text-info" href="#">About Us</a>
+              </li>
+              <li class="nav-item fs-4">
+                <a class="nav-link text-info" href="#"></a>
+              </li>           
+            </ul>
+            <form class="d-flex" role="search">
+              
+              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+              <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+          </div> 
+        </div>
+      </nav>
+
+      <!-- <a class="btn btn-primary" data-bs-toggle="offcanvas" href="#offcanvasExample" role="button" aria-controls="offcanvasExample ">
+        Sign In
+      </a>  -->
+      <button class=" btn btn-primary  float-end m-3" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasExample" aria-controls="offcanvasExample">
+        SignIn
+      </button><br><br>
+
+      <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasExampleLabel">Offcanvas</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <div>
+            Sign In to get more Premium chapters and new High Rated Novels to Enjoy...
+          </div>
+          <div class="dropdown mt-3">
+            <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+              Sign In for
+            </button>
+            <ul class="dropdown-menu">
+              <input type="radio">Info
+              <li><a class="dropdown-item" href="#">SignIn</a></li>
+              <li><a class="dropdown-item" href="#">Contact Info</a></li>
+              <li><a class="dropdown-item" href="#"></a> Novels</li>
+              <li><a class="dropdown-item" href="#">Manga</a></li>
+              <li><a class="dropdown-item" href="#">Cartoon</a></li>
+              
+          <p>Select a Option:</p>
+
+          <div>
+              <input type="radio" 
+                    id="Netflix" 
+                    name="brand" 
+                    value="Netflix">
+              <label for="Netflix">Normal --><a href="#">$50</a></label>
+          </div>
+
+          <div>
+              <input type="radio" 
+                    id="Audi" 
+                    name="brand" 
+                    value="Audi">
+              <label for="Audi">Premium--><a href="#">$80</a></label>
+          </div>
+          
+            </ul>
+
+          </div>
+          
+        </div>
+      </div>
+
+
+      <div class="bg-light clearfix m-3 p-2">
+        <button type="button" class="btn btn-primary float-start">Manga</button>
+        <!-- <button type="button" class="btn btn-secondary float-end">Geners</button> -->
+
+      <button class=" btn btn-primary float-end" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasTop" aria-controls="offcanvasTop" >Genres</button>
+
+      <div class="offcanvas offcanvas-top" tabindex="-1" id="offcanvasTop" aria-labelledby="offcanvasTopLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasTopLabel">Select Your Interest</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          
+          <div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Adaptation
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Adventure
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Aliens
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+        Antology
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Childhood Friends
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          College Life
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Drama
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Dungeons
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          fantacy
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Fan-Colored
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Games
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Harem
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Historical
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2" checked>
+        <label class="form-check-label" for="radioDefault2">
+          Horror
+          
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Isekai
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Kids
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Magic
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Mystery
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Omegaverse
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Reincarnation
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Revenge
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Romance
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+        Foyal Family
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Royalty
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          School Life
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Sci-fi
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Slice Of Life
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+        Super Power
+        </label>
+      </div>
+        </div>
+      </div>
+
+
+      </div>
+
+
+      <div class="d-flex justify-content-evenly m-5">
+        
+
+
+            <div class="card" style="width: 13rem; ">
+              <img src="https://n29.mbwnp.org/media/mbim/d8a/d8a838fba9e6d5f7de0ae4f32144d93eef2802c9_384_549_38746.webp" class="card-img-top" alt="...">
+              <div class="card-body  ">
+                <h5 class="card-text">I will raise this family</h5>
+              </div>
+              <div class="card-body">
+                  <a href="./chapter.html" class="card-link">Chapter 1</a>
+                <a href="#" class="card-link">Latest Ch</a>
+              </div>
+            </div>
+
+            <div class="card" style="width: 13rem; ">
+              <img src="https://n15.mbtmv.org/media/mbim/cd0/cd0917c53a3102540e09e10da7164c6d232c054c_600_750_88170.webp" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-text">Rosemary's Awakening</h5>
+              </div>
+              <div class="card-body">
+                  <a href="#" class="card-link">Chapter 1</a>
+                <a href="#" class="card-link">Latest Ch</a>
+              </div>
+            </div>
+
+
+            <div class="card" style="width: 13rem;">
+              <img src="https://n17.mbwww.org/media/mbim/4a4/4a491c5642f2e2b8be110412f18e934ca9bb92dd_600_870_76204.webp" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-text">A Regressor's Tale of Cultivation</h5>
+              </div>
+              <div class="card-body">
+                <a href="#" class="card-link">Chapter 1</a>
+                <a href="#" class="card-link">Latest Ch</a>
+              </div>
+            </div>
+
+
+            <div class="card" style="width: 13rem;">
+              <img src="https://n01.mbqtj.org/media/mbim/b59/b59dc019ce191fcd5ec4cc90410ce7ec4aaea28f_600_915_102620.webp" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-text">How to live as a Civil Servant in Murim</h5>
+              </div>
+              <div class="card-body">
+              <a href="#" class="card-link">Chapter 1</a>
+                <a href="#" class="card-link">Latest Ch</a>
+              </div>
+            </div>
+
+
+            <div class="card" style="width: 13rem;">
+              <img src="https://n29.mbmyj.org/thumb/W300/ampi/c02/c021191fcbedba6c26e156a6c1150c2efdaae668_960_1440_413955.jpeg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-text">The Legendary Spearman Returns </h5>
+              </div>
+              <div class="card-body">
+                <a href="#" class="card-link">Chapter 1</a>
+                <a href="#" class="card-link">Latest Ch</a>
+              </div>
+            </div>
+
+            
+
+      </div>
+
+      <div class="d-flex justify-content-evenly m-5 ">
+        
+
+
+            <div class="card" style="width: 13rem;">
+              <img src="https://n21.mbxma.org/media/mbim/b64/b6444fac04c158d01e8e6abc0d4ad6d6c41c0254_600_858_97064.webp" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-text">The World-Class Extra's Walkthrough</h5>
+              </div>
+              <div class="card-body">
+                  <a href="./chapter.html" class="card-link">Chapter 1</a>
+                <a href="#" class="card-link">Latest Ch</a>
+              </div>
+            </div>
+
+            <div class="card" style="width: 13rem;">
+              <img src="https://k02.mbimg.org/media/mbim/fa5/fa5777d64dd21a9f0114b20e51797e7f26e82c9f_600_864_53696.webp" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-text">Ultimate Shut-in</h5>
+              </div>
+              <div class="card-body">
+                  <a href="#" class="card-link">Chapter 1</a>
+                <a href="#" class="card-link">Latest Ch</a>
+              </div>
+            </div>
+
+
+            <div class="card" style="width: 13rem;">
+              <img src="https://n27.mbwww.org/media/mbim/1b2/1b2cdf16175595daa443405bf3dbb77e074f903c_400_600_80292.webp" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-text">Playing Revenge Against God </h5>
+              </div>
+              <div class="card-body">
+                <a href="#" class="card-link">Chapter 1</a>
+                <a href="#" class="card-link">Latest Ch</a>
+              </div>
+            </div>
+
+
+            <div class="card" style="width: 13rem;">
+              <img src="https://n17.mbwnp.org/media/mbim/9e5/9e5a7f02159f52b5a07b42bbe39db92076e0b1a4_400_600_49280.webp" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-text">Pick Me Up</h5>
+              </div>
+              <div class="card-body">
+              <a href="#" class="card-link">Chapter 1</a>
+                <a href="#" class="card-link">Latest Ch</a>
+              </div>
+            </div>
+
+
+            <div class="card" style="width: 13rem;">
+              <img src="https://n04.mbimg.org/media/mbim/c62/c62be35e8eb8d5b76e2f9fd1ef5619d3384d37ae_600_800_49468.webp" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-text">This Curse Is Just Awesome</h5>
+              </div>
+              <div class="card-body">
+                <a href="#" class="card-link">Chapter 1</a>
+                <a href="#" class="card-link">Latest Ch</a>
+              </div>
+            </div>
+
+
+      </div>
+
+
+<div class="bg-dark">
+
+      <div class="bg-light clearfix m-3 p-2">
+        <button type="button" class="btn btn-primary float-start">Novels</button>
+        <!-- <button type="button" class="btn btn-secondary float-end">Geners</button> -->
+        <button class=" btn btn-primary float-end" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasTop" aria-controls="offcanvasTop" >Genres</button>
+
+      <div class="offcanvas offcanvas-top" tabindex="-1" id="offcanvasTop" aria-labelledby="offcanvasTopLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasTopLabel">Offcanvas top</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          Select an Option
+          <div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Adaptation
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Adventure
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Aliens
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+        Antology
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Childhood Friends
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          College Life
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Drama
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Dungeons
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          fantacy
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Fan-Colored
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Games
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Harem
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Historical
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2" checked>
+        <label class="form-check-label" for="radioDefault2">
+          Horror
+          
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Isekai
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Kids
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Magic
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Mystery
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Omegaverse
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Reincarnation
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Revenge
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Romance
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+        Foyal Family
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Royalty
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          School Life
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Sci-fi
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+          Slice Of Life
+        </label>
+      </div><div class="form-check">
+        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+        <label class="form-check-label" for="radioDefault1">
+        Super Power
+        </label>
+      </div>
+        </div>
+      </div>
+
+
+      </div>
+
+
+      </div>
+
+<!-- <div class="bg-dark"> -->
+      <div class="d-flex justify-content-evenly m-5 ">
+        
+
+
+            <div class="card" style="width: 13rem;">
+              <img src="https://img.novelcool.com/logo/202301/74/The_Beginning_After_The_End_Manga1200.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-text">The Beginning of the End</h5>
+              </div>
+              <div class="card-body">
+                  <a href="chapter.html" class="card-link">Chapter 1</a>
+                <a href="./Latest ch.html" class="card-link">Latest Ch</a>
+              </div>
+            </div>
+
+            <div class="card" style="width: 13rem;">
+              <img src="https://img.novelcool.com/logo/202505/5a/Lord_Baby_Runs_A_Romance_Fantasy_With_Cash7679.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-text">Lord Baby Runs A Romance Fantacy With Cash</h5>
+              </div>
+              <div class="card-body">
+                  <a href="chapter.html" class="card-link">Chapter 1</a>
+                <a href="./Latest ch.html" class="card-link">Latest Ch</a>
+              </div>
+            </div>
+            <div class="card" style="width: 13rem;">
+              <img src="https://img.novelcool.com/logo/202505/ca/Trash_Of_The_Count_s_Family3368.png" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-text">Trash Of The Count's Family</h5>
+              </div>
+              <div class="card-body">
+                  <a href="chapter.html" class="card-link">Chapter 1</a>
+                <a href="./Latest ch.html" class="card-link">Latest Ch</a>
+              </div>
+            </div>
+            <div class="card" style="width: 13rem;">
+              <img src="https://img.novelcool.com/logo/202505/52/Omniscient_Reader_s_Viewpoint9271.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-text">Omniscient Readers Viewpoint</h5>
+              </div>
+              <div class="card-body">
+                  <a href="chapter.html" class="card-link">Chapter 1</a>
+                <a href="./Latest ch.html" class="card-link">Latest Ch</a>
+              </div>
+            </div>
+          
+
+            <div class="card" style="width: 13rem;">
+              <img src="https://img.novelcool.com/logo/202505/e7/Nano_Machine9858.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-text">Nano Machine</h5>
+              </div>
+              <div class="card-body">
+                <a href="chapter.html" class="card-link">Chapter 1</a>
+                <a href="./Latest ch.html" class="card-link">Latest Ch</a>
+              </div>
+            </div>
+
+      </div>
+
+
+
+      <div class="d-flex justify-content-evenly m-5">
+        
+
+
+            <div class="card" style="width: 13rem;">
+              <img src="https://img.novelcool.com/logo/202501/2f/Steadily_becoming_a_saint_the_immortal_officials_hired_me_to_tend_the_horses6957.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-text">Steadily becoming a saint the immortal officials hired me to tend the horses</h5>
+              </div>
+              <div class="card-body">
+                  <a href="chapter.html" class="card-link">Chapter 1</a>
+                <a href="./Latest ch.html" class="card-link">Latest Ch</a>
+              </div>
+            </div>
+
+            <div class="card" style="width: 13rem;">
+              <img src="https://img.novelcool.com/logo/202301/5d/Second_Life_Ranker_Manga2563.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-text">Life Rankern Manga</h5>
+              </div>
+              <div class="card-body">
+                  <a href="chapter.html" class="card-link">Chapter 1</a>
+                <a href="./Latest ch.html" class="card-link">Latest Ch</a>
+              </div>
+            </div>
+            <div class="card" style="width: 13rem;">
+              <img src="https://img.novelcool.com/logo/202301/c3/Taming_Master_Manga1096.png" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-text">Taming Master Manga</h5>
+              </div>
+              <div class="card-body">
+                  <a href="chapter.html" class="card-link">Chapter 1</a>
+                <a href="./Latest ch.html" class="card-link">Latest Ch</a>
+              </div>
+            </div>
+            <div class="card" style="width: 13rem;">
+              <img src="https://img.novelcool.com/logo/202301/fb/The_Legendary_Mechanic_Manga1593.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-text">The Legendary Mechanic Manga</h5>
+              </div>
+              <div class="card-body">
+                  <a href="chapter.html" class="card-link">Chapter 1</a>
+                <a href="./Latest ch.html" class="card-link">Latest Ch</a>
+              </div>
+            </div>
+          
+
+            <div class="card" style="width: 13rem;">
+              <img src="https://img.novelcool.com/logo/201912/c0/I_Met_The_Male_Lead_In_Prison4272.png" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-text">I Met The Male Lead In Prison</h5>
+              </div>
+              <div class="card-body">
+                <a href="chapter.html" class="card-link">Chapter 1</a>
+                <a href="./Latest ch.html" class="card-link">Latest Ch</a>
+              </div>
+            </div>
+
+      </div>
+
+
+      <!-- <p>
+        <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseWidthExample" aria-expanded="false" aria-controls="collapseWidthExample">
+          Toggle width collapse
+        </button>
+      </p>
+      <div style="min-height: 120px;">
+        <div class="collapse collapse-horizontal" id="collapseWidthExample">
+          <div class="card card-body" style="width: 300px;">
+            This is some placeholder content for a horizontal collapse. It’s hidden by default and shown when triggered.
+          </div>
+        </div>
+      </div> -->
+
+
+      <div class="card text-center">
+        <div class="card-header bg-success-subtle">
+          Featured
+        </div>
+        <div class="card-body bg-info-subtle">
+          <h5 class="card-title">Manga & Novels.com</h5>
+          <p class="card-text">To Read Latest Chapters and more novels Subscribe to our Premium Channel.</p>
+          <a href="#" class="btn btn-primary">Premium</a>
+          
+          <nav class="nav">
+        <a class="nav-link active" aria-current="page" href="#">Active</a>
+        <a class="nav-link" href="#">Home</a>
+        <a class="nav-link" href="#">Instructions</a>
+        <a class="nav-link" href="#">Privacy</a>
+        <a class="nav-link" href="#">Terms of Service</a>
+        <a class="nav-link" href="#">Contact Us</a>
+
+      </nav>
+        </div>
+      </div>
+          
+        </div>
+        
+        <div class="card-footer text-body-secondary">
+          @2018-2025 Manga & Novels.com all rights are reserved
+        </div>
+        
+      </div>
+   </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>
